@@ -1,6 +1,6 @@
 # Bienvenue sur le wiki d'Aycraft !
  
-Aycraft est un serveur [Minecraft](https://minecraft.net/) écrit en fonctions minecraft (mcfunctions) qui est donc complètement en "vanilla", et utilise [Paper](https://github.com/PaperMC/Paper). Le code d'Aycraft est complètement synthétisé par nos développeurs, vous pourrez donc trouver sur le serveur quelques références ou inspirations issues d'autres serveurs, mais rien d'identique, biensur.
+Aycraft est un serveur [Minecraft](https://minecraft.net/) écrit en fonctions minecraft (mcfunctions) qui est donc complètement en "vanilla", et utilise [Paper](https://github.com/PaperMC/Paper). Le code d'Aycraft est complètement synthétisé par nos développeurs, vous pourrez donc trouver sur le serveur quelques références ou inspirations issues d'autres serveurs, mais rien d'identique, bien sûr.
 
 Ce wiki documente Aycraft principalement pour les propriétaires du serveur et les développeurs.
 
