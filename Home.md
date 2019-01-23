@@ -8,8 +8,6 @@ Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondr
 
 ## Contribuer
 * [Contrat de licence du contributeur]()
-* [Comment aider]()
-* [Conseils de configuration]()
-* [Contribuer]()
-* [Style de code]()
+* [Contribuer](https://github.com/Aycraft/Aycraft_1.14/blob/master/CONTRIBUTING.md)
+* [Conventions d'écriture]()
 * [Politique sur les contributions]()
