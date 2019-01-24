@@ -7,7 +7,7 @@ Ce wiki documente Aycraft principalement pour les propriétaires du serveur et l
 Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondre à votre question, vous pouvez discuter avec nous via [notre serveur Discord](https://discord.gg/vqRNfaC).
 
 ## Contribuer
-* [Contrat de licence du contributeur]()
+* [Contrat de licence du contributeur](https://github.com/Aycraft/Aycraft_1.14/wiki/Contrat-de-licence-du-contributeur)
 * [Contribuer](https://github.com/Aycraft/Aycraft_1.14/blob/master/CONTRIBUTING.md)
 * [Conventions d'écriture]()
 * [Politique sur les contributions]()
