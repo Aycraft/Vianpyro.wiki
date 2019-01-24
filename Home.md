@@ -10,4 +10,4 @@ Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondr
 * [Contrat de licence du contributeur](https://github.com/Aycraft/Aycraft_1.14/wiki/Contrat-de-licence-du-contributeur)
 * [Contribuer](https://github.com/Aycraft/Aycraft_1.14/blob/master/CONTRIBUTING.md)
 * [Conventions d'écriture](https://github.com/Aycraft/Aycraft_1.14/wiki/Conventions-d'%C3%A9criture)
-* [Politique sur les contributions]()
+* [Politique sur les contributions](https://github.com/Aycraft/Aycraft_1.14/wiki/Politique-sur-les-contributions)
