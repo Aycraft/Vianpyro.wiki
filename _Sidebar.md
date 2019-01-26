@@ -8,4 +8,4 @@
 
 ## Informations diverses
 * [Liste des membres du personnel](https://github.com/Aycraft/Aycraft_1.14/wiki/Liste-des-membres-du-personnel)
-* [Grades du serveur]()
+* [Grades du serveur](https://github.com/Aycraft/Aycraft_1.14/wiki/Liste-des-grades-du-serveur)
