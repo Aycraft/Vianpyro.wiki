@@ -7,5 +7,5 @@
 * [Politique sur les contributions](https://github.com/Aycraft/Aycraft_1.14/wiki/Politique-sur-les-contributions)
 
 ## Informations diverses
-* [Liste des membres du personnel]()
+* [Liste des membres du personnel](https://github.com/Aycraft/Aycraft_1.14/wiki/Liste-des-membres-du-personnel)
 * [Grades du serveur]()
