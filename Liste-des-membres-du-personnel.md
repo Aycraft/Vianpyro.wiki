@@ -1,11 +1,11 @@
-# Liste du personnel d'Aycraft 
+# Liste des membres du personnel d'Aycraft 
 
 ## Gestionaires(s)
 ### Fondateur(s) :
 - `aygame`
 ### Administrateur(s) :
-- `Haugtolas`
 - `Fabaure`
+- `Haugtolas`
 ### Chef-Ingénieur :
 - `mathaym25`
 ### Chef-Builder :
@@ -17,13 +17,13 @@
 ### Ingénieur(s) :
 - `Vianpyro`
 ### Modérateur(s) :
+- `Catsuri33`
+- `_Fire_Ghost_`
 - `matiousse15`
 - `Multicort`
-- `_Fire_Ghost_`
-- `Catsuri33`
 ### Builder(s) :
-- `vinzvador`
 - `Marlax_`
+- `vinzvador`
 ### Assistant(s) :
 - `Zaled`
 
